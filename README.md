@@ -2,7 +2,7 @@
 #### Video Demo: <https://youtu.be/piX8lwvWmFQ>
 #### Description:
 
-**This is my final project for [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/python/).**
+**This is my final project for [CS50's Introduction to Programming with Python](https://cs50.harvard.edu/python/), for which I earned a [verified certificate](https://courses.edx.org/certificates/43edcb89703a409d937c7665dac20dfb).**
 
 QuickSpend API is a small expense tracker built with Python and FastAPI. Instead of filling in forms, the user types a short sentence such as `coffee 4.50 food`, and the API turns it into a structured expense, saves it to a CSV file, and can later list, edit, delete or summarize the expenses. There is no frontend: FastAPI's built-in `/docs` page is used to try every endpoint.
 
